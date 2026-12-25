@@ -40,7 +40,7 @@ Each sentence is validated and stripped of its `*XX` suffix before tokenization,
 ### Project Structure
 
 ```text
-NMEA-parser/
+NMEA_Parser_v2/
 ├── include/                  # Polymorphic message definitions, parser, helper, and exporter headers
 ├── src/                      # Core parsing, checksum validation, CSV/KML export, and CLI entry point
 ├── data/                     # Sample NMEA 0183 GNSS log file (nmea_logs.txt)
@@ -62,7 +62,7 @@ NMEA-parser/
 ```bash
 # Clone the repository
 git clone https://github.com/waxier137/NMEA_Parser_v2.git
-cd NMEA-parser
+cd NMEA_Parser_v2
 
 # Configure & build with vcpkg (Release mode)
 cmake -B build -S . -DCMAKE_BUILD_TYPE=Release \
