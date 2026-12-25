@@ -61,7 +61,7 @@ NMEA-parser/
 
 ```bash
 # Clone the repository
-git clone [https://github.com/waxier137/NMEA-parser.git](https://github.com/waxier137/NMEA-parser.git)
+git clone https://github.com/waxier137/Carla_HD_Map_Generation
 cd NMEA-parser
 
 # Configure & build with vcpkg (Release mode)
